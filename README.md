@@ -80,15 +80,18 @@ The objective was to transform raw data into meaningful insights by applying pro
 
 ### Data Cleaning
 
-(Add screenshot here)
+<img width="1917" height="918" alt="Screenshot 2026-07-21 124109" src="https://github.com/user-attachments/assets/27ff332c-e7d8-4816-b4bb-6e1651829711" />
+
 
 ### Pivot Tables
 
-(Add screenshot here)
+<img width="1612" height="757" alt="Screenshot 2026-07-21 124122" src="https://github.com/user-attachments/assets/51c1e19b-4a58-43e3-8c9b-f7a0394fc1a1" />
+
 
 ### Pivot Charts
 
-(Add screenshot here)
+<img width="1828" height="886" alt="Screenshot 2026-07-21 124137" src="https://github.com/user-attachments/assets/e95bb3d6-e925-4735-bc86-29d611d6b086" />
+
 
 ---
 
@@ -108,7 +111,7 @@ This project enhanced my practical knowledge of:
 
 If you have suggestions or feedback, feel free to connect with me.
 
-**LinkedIn:** *(Add your LinkedIn profile URL)*
+**LinkedIn:** *(www.linkedin.com/in/niranjanpowar)*
 
 ---
 
